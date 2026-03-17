@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+}
+table {
+    width:90%;
+    margin: auto;
+    margin-top:3vh;
+    height: 97vh;
+}
+
+td {
+    width: 5%;
+    height: 7vh;
+}
+
+.borda { border: solid;
+text-align: center;}
+
+div { text-align: left;
+    border-radius: 7px;}
+
+.naometais { background-color: rgb(129, 255, 156);
+    border-radius: 7px;}
+
+.hidrogenio { background-color: rgb(123, 190, 252);
+    border-radius: 7px;}
+
+.metaisalcalinos {background-color: rgb(255, 211, 65);
+    border-radius: 7px;}
+
+.metaisalcalinosterrosos {background-color: rgb(255, 255, 142);
+    border-radius: 7px;}
+
+.metaistransicao {background-color: rgb(252, 184, 195);
+    border-radius: 7px;}
+
+.gasesnobres {background-color: rgb(109, 82, 153);
+    border-radius: 7px;}
+
+.halogenios {background-color: rgb(130, 205, 255);
+    border-radius: 7px;}
+
+.semimetais {background-color: rgb(73, 119, 131);
+    border-radius: 7px;}
+
+.outrosmetais {background-color: rgb(151, 144, 255);
+    border-radius: 7px;}
+
+.lantanideos {background-color: rgb(255, 93, 93);
+    border-radius: 7px;}
+
+.actinideos {background-color:rgb(255, 149, 220);
+    border-radius: 7px;}
+
+#legenda { height: 20px;
+border-radius: 7px;
+td {height: 30px;
+width: 1%} }
